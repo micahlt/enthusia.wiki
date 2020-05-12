@@ -1,0 +1,2 @@
+# Welcome to the Enthusia wiki!
+If you're here, you're probably looking for instructions on how to set up your own Enthusia site.  You're in the wrong place!  Check out the [`enthuse` wiki](https://github.com/micahlt/enthuse/wiki) to learn how to use the `npm` CLI and structure your settings.
